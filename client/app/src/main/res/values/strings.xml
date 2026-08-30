@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">投屏助手</string>
+    <string name="service_notification_title">投屏服务运行中</string>
+    <string name="service_notification_text">正在等待手机投屏</string>
+    <string name="settings_title">设置</string>
+    <string name="device_name_label">设备名称（手机投屏列表中显示的名称）</string>
+    <string name="save">保存</string>
+    <string name="network_info_label">网络信息</string>
+    <string name="restore_default">恢复默认</string>
+    <string name="about_label">关于</string>
+    <string name="about_content">投屏助手 v1.0\n基于 DLNA/UPnP 协议的电视投屏接收端。\n请确保手机与本设备连接同一 WiFi。</string>
+    <string name="osd_ready">投屏助手已就绪</string>
+    <string name="status_waiting">等待投屏</string>
+</resources>
